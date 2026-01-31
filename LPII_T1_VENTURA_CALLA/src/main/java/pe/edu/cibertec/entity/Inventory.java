@@ -27,4 +27,53 @@ public class Inventory {
     private String motivoIngreso;
 
     private int estado;
+
+	public int getIdInv() {
+		return idInv;
+	}
+
+	public void setIdInv(int idInv) {
+		this.idInv = idInv;
+	}
+
+	public Date getFecha() {
+		return fecha;
+	}
+
+	public void setFecha(Date fecha) {
+		this.fecha = fecha;
+	}
+
+	public Product getProduct() {
+		return product;
+	}
+
+	public void setProduct(Product product) {
+		this.product = product;
+	}
+
+	public double getCostoIngreso() {
+		return costoIngreso;
+	}
+
+	public void setCostoIngreso(double costoIngreso) {
+		this.costoIngreso = costoIngreso;
+	}
+
+	public String getMotivoIngreso() {
+		return motivoIngreso;
+	}
+
+	public void setMotivoIngreso(String motivoIngreso) {
+		this.motivoIngreso = motivoIngreso;
+	}
+
+	public int getEstado() {
+		return estado;
+	}
+
+	public void setEstado(int estado) {
+		this.estado = estado;
+	}
+    
 }
