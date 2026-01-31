@@ -19,4 +19,30 @@ public class Category {
     @Column(name = "frecuencia_compra", nullable = false)
     private FrecuenciaCompra frecuenciaCompra;
 
+	public int getIdCat() {
+		return idCat;
+	}
+
+	public void setIdCat(int idCat) {
+		this.idCat = idCat;
+	}
+
+	public String getDescripcion() {
+		return descripcion;
+	}
+
+	public void setDescripcion(String descripcion) {
+		this.descripcion = descripcion;
+	}
+
+	public FrecuenciaCompra getFrecuenciaCompra() {
+		return frecuenciaCompra;
+	}
+
+	public void setFrecuenciaCompra(FrecuenciaCompra frecuenciaCompra) {
+		this.frecuenciaCompra = frecuenciaCompra;
+	}
+    
+    
+
 }

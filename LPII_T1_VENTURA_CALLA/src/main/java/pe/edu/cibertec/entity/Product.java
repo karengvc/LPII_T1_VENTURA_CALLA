@@ -20,4 +20,38 @@ public class Product {
 
     @Column(name = "stock_actual")
     private int stockActual;
+
+	public int getIdProd() {
+		return idProd;
+	}
+
+	public void setIdProd(int idProd) {
+		this.idProd = idProd;
+	}
+
+	public String getNomProd() {
+		return nomProd;
+	}
+
+	public void setNomProd(String nomProd) {
+		this.nomProd = nomProd;
+	}
+
+	public Category getCategory() {
+		return category;
+	}
+
+	public void setCategory(Category category) {
+		this.category = category;
+	}
+
+	public int getStockActual() {
+		return stockActual;
+	}
+
+	public void setStockActual(int stockActual) {
+		this.stockActual = stockActual;
+	}
+    
+    
 }
